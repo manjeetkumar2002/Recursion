@@ -45,5 +45,9 @@ int main(){
 
 
     // problem 2
-    printEven(8);
+    int n = 9;
+    if(n%2==0)
+    printEven(n);
+    else
+    printEven(n-1);
 }
